@@ -88,6 +88,7 @@ Java & Spring Boot · MSA · Performance Optimization · Concurrency Control
 
 * **OPIc IM2** (2026.09)
 * **정보처리기사** (2023.09)
+* * **SQLD** (2026.12)
 
 ### 🚌 Algorithm
 <!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=oneul0&layout=compact) -->
